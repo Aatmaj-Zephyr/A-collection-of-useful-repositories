@@ -96,6 +96,7 @@ So what are we waiting for! Let's get started!
 | [![Repo name](https://github-readme-stats.vercel.app/api/pin/?username=viraptor&repo=reverse-interview)](	https://github.com/viraptor/reverse-interview) | [![Repo name](https://github-readme-stats.vercel.app/api/pin/?username=yangshun&repo=tech-interview-handbook)](	https://github.com/yangshun/tech-interview-handbook)|
 | [![Repo name](https://github-readme-stats.vercel.app/api/pin/?username=Olshansk&repo=interview)](	https://github.com/Olshansk/interview) | [![Repo name](https://github-readme-stats.vercel.app/api/pin/?username=coding-club-iit-jammu&repo=Coding-Interview-Preparation)](	https://github.com/coding-club-iit-jammu/Coding-Interview-Preparation) |
 | [![Repo name](https://github-readme-stats.vercel.app/api/pin/?username=riti2409&repo=Resources-for-preparation-Of-Placements)](	https://github.com/riti2409/Resources-for-preparation-Of-Placements) | [![Repo name](https://github-readme-stats.vercel.app/api/pin/?username=tsiege&repo=Tech-Interview-Cheat-Sheet)](	https://github.com/tsiege/Tech-Interview-Cheat-Sheet) |
+| [![Repo name](https://github-readme-stats.vercel.app/api/pin/?username=design-gurus&repo=grokking-system-design)](https://github.com/design-gurus/grokking-system-design) |
  
 
 
